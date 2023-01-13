@@ -1,6 +1,5 @@
 Welcome to the donorable wiki!
 
-UI
-Development.
+[UI Development](https://github.com/louisroehrs/donorable/wiki/Background-and-Philosophy-of-Design)
 
 
