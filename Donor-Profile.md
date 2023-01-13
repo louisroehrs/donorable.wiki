@@ -1,0 +1,3 @@
+![IMG_8846](https://user-images.githubusercontent.com/7832073/212222362-208fa1b9-d9b9-4a17-b4f5-fb936a5cbc48.jpeg)
+
+Thoughts coming...
