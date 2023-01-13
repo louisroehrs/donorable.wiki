@@ -9,9 +9,9 @@ Workflows:
 
 [User On-Boarding](https://github.com/louisroehrs/donorable/wiki/User-On-Boarding)
 
-Donor Profile
+[Donor Profile](https://github.com/louisroehrs/donorable/wiki/Donor-Profile)
 
-Non-Profit Profile
+[Non-Profit Profile](https://github.com/louisroehrs/donorable/wiki/Non-Profit-Profile)
 
 
 
